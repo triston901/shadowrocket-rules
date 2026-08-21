@@ -1,0 +1,11 @@
+# Apple Push Notification Service
+DOMAIN-SUFFIX,push.apple.com
+
+# iCloud 系统服务
+DOMAIN,metrics.icloud.com
+DOMAIN,gateway.icloud.com
+DOMAIN,gateway.icloud.com.cn
+
+# Apple 系统连接与设备服务
+DOMAIN-SUFFIX,ess.apple.com
+DOMAIN-SUFFIX,configuration.apple.com
