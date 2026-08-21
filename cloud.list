@@ -1,0 +1,11 @@
+DOMAIN-SUFFIX,amazonaws.com
+DOMAIN-SUFFIX,aws.amazon.com
+
+DOMAIN-SUFFIX,azure.com
+DOMAIN-SUFFIX,microsoft.com
+
+DOMAIN-SUFFIX,cloudflare.com
+DOMAIN-SUFFIX,cloudflareinsights.com
+
+DOMAIN-SUFFIX,vercel.app
+DOMAIN-SUFFIX,netlify.app
