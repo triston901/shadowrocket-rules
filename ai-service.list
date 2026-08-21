@@ -1,0 +1,66 @@
+# ==========================
+# OpenAI
+# ==========================
+
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+
+
+# ==========================
+# Anthropic Claude
+# ==========================
+
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+
+
+# ==========================
+# Google AI
+# ==========================
+
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,gemini.google.com
+
+
+# ==========================
+# xAI Grok
+# ==========================
+
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,grok.com
+
+
+# ==========================
+# Perplexity
+# ==========================
+
+DOMAIN-SUFFIX,perplexity.ai
+
+
+# ==========================
+# Mistral
+# ==========================
+
+DOMAIN-SUFFIX,mistral.ai
+
+
+# ==========================
+# HuggingFace
+# ==========================
+
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,hf.co
+
+
+# ==========================
+# Open Source AI生态
+# ==========================
+
+DOMAIN-SUFFIX,pytorch.org
+DOMAIN-SUFFIX,tensorflow.org
+DOMAIN-SUFFIX,kaggle.com
