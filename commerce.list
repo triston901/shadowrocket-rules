@@ -1,0 +1,25 @@
+# Amazon
+DOMAIN-SUFFIX,amazon.com
+DOMAIN-SUFFIX,amazon.ca
+DOMAIN-SUFFIX,amazon.co.uk
+DOMAIN-SUFFIX,amazon.co.jp
+DOMAIN-SUFFIX,amazon.com.au
+DOMAIN-SUFFIX,amazon.de
+DOMAIN-SUFFIX,amazon.fr
+DOMAIN-SUFFIX,amazon.it
+DOMAIN-SUFFIX,amazon.es
+DOMAIN-SUFFIX,amazon.sg
+
+DOMAIN-SUFFIX,amazonpay.com
+DOMAIN-SUFFIX,amazonimages.com
+DOMAIN-SUFFIX,images-amazon.com
+DOMAIN-SUFFIX,media-amazon.com
+DOMAIN-SUFFIX,ssl-images-amazon.com
+DOMAIN-SUFFIX,amzn.com
+DOMAIN-SUFFIX,amzn.to
+
+# eBay
+DOMAIN-SUFFIX,ebay.com
+
+# Etsy
+DOMAIN-SUFFIX,etsy.com
