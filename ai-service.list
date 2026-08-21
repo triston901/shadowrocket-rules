@@ -1,34 +1,55 @@
 # ==========================
-# OpenAI
+# OpenAI / ChatGPT
 # ==========================
+
+DOMAIN,browser-intake-datadoghq.com
+DOMAIN,chat.openai.com.cdn.cloudflare.net
+DOMAIN,openai-api.arkoselabs.com
+DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+DOMAIN,openaicomproductionae4b.blob.core.windows.net
+DOMAIN,production-openaicom-storage.azureedge.net
 
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,chatgpt.livekit.cloud
+DOMAIN-SUFFIX,host.livekit.cloud
+DOMAIN-SUFFIX,turn.livekit.cloud
+DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+DOMAIN-SUFFIX,openaicom.imgix.net
 
 
 # ==========================
-# Anthropic Claude
+# Anthropic / Claude
 # ==========================
 
+DOMAIN,cdn.usefathom.com
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
 
 
 # ==========================
-# Google AI
+# Google Gemini
 # ==========================
 
-DOMAIN-SUFFIX,google.com
-DOMAIN-SUFFIX,googleapis.com
-DOMAIN-SUFFIX,gstatic.com
-DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN,ai.google.dev
+DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,makersuite.google.com
+
+DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,generativeai.google
+DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+DOMAIN-SUFFIX,apis.google.com
+
+DOMAIN-KEYWORD,generativelanguage
 
 
 # ==========================
-# xAI Grok
+# xAI / Grok
 # ==========================
 
 DOMAIN-SUFFIX,x.ai
@@ -50,17 +71,8 @@ DOMAIN-SUFFIX,mistral.ai
 
 
 # ==========================
-# HuggingFace
+# Hugging Face
 # ==========================
 
 DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,hf.co
-
-
-# ==========================
-# Open Source AI生态
-# ==========================
-
-DOMAIN-SUFFIX,pytorch.org
-DOMAIN-SUFFIX,tensorflow.org
-DOMAIN-SUFFIX,kaggle.com
