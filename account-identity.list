@@ -1,0 +1,14 @@
+DOMAIN-SUFFIX,accounts.google.com
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,gstatic.com
+
+DOMAIN-SUFFIX,login.microsoftonline.com
+DOMAIN-SUFFIX,microsoft.com
+DOMAIN-SUFFIX,live.com
+DOMAIN-SUFFIX,office.com
+
+DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,icloud.com
+
+DOMAIN-SUFFIX,auth0.com
+DOMAIN-SUFFIX,okta.com
