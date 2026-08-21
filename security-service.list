@@ -1,0 +1,46 @@
+# ==========================
+# Cloudflare
+# ==========================
+
+DOMAIN-SUFFIX,cloudflare.com
+DOMAIN-SUFFIX,cloudflareinsights.com
+DOMAIN-SUFFIX,cloudflare-dns.com
+
+
+# ==========================
+# 验证码
+# ==========================
+
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,recaptcha.net
+DOMAIN-SUFFIX,googleapis.com
+
+
+# ==========================
+# Akamai CDN
+# ==========================
+
+DOMAIN-SUFFIX,akamai.com
+DOMAIN-SUFFIX,akamaiedge.net
+
+
+# ==========================
+# Fastly CDN
+# ==========================
+
+DOMAIN-SUFFIX,fastly.com
+DOMAIN-SUFFIX,fastly.net
+
+
+# ==========================
+# Amazon CDN
+# ==========================
+
+DOMAIN-SUFFIX,cloudfront.net
+
+
+# ==========================
+# Azure CDN
+# ==========================
+
+DOMAIN-SUFFIX,azureedge.net
