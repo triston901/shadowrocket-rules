@@ -1,11 +1,15 @@
-DOMAIN-SUFFIX,amazonaws.com
-DOMAIN-SUFFIX,aws.amazon.com
+# AWS 管理入口
+DOMAIN,console.aws.amazon.com
+DOMAIN,signin.aws.amazon.com
 
-DOMAIN-SUFFIX,azure.com
-DOMAIN-SUFFIX,microsoft.com
+# Microsoft Azure 管理入口
+DOMAIN,portal.azure.com
 
-DOMAIN-SUFFIX,cloudflare.com
-DOMAIN-SUFFIX,cloudflareinsights.com
+# Cloudflare 管理后台
+DOMAIN,dash.cloudflare.com
 
-DOMAIN-SUFFIX,vercel.app
-DOMAIN-SUFFIX,netlify.app
+# Vercel
+DOMAIN-SUFFIX,vercel.com
+
+# Netlify 管理后台
+DOMAIN,app.netlify.com
