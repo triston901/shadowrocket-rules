@@ -12,3 +12,5 @@ DOMAIN-SUFFIX,pypi.org
 
 DOMAIN-SUFFIX,stackoverflow.com
 DOMAIN-SUFFIX,stackexchange.com
+
+DOMAIN-SUFFIX,openrouter.ai
