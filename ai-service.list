@@ -30,23 +30,33 @@ DOMAIN-SUFFIX,claude.ai
 
 
 # ==========================
-# Google Gemini
+# Google / Gemini
+# 账号、API、验证码、静态资源统一使用美国住宅出口
 # ==========================
 
+# Google AI 独立域名
 DOMAIN,ai.google.dev
-DOMAIN,alkalimakersuite-pa.clients6.google.com
-DOMAIN,makersuite.google.com
-
-DOMAIN-SUFFIX,bard.google.com
-DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deepmind.google
-DOMAIN-SUFFIX,generativeai.google
-DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
-DOMAIN-SUFFIX,apis.google.com
 
+# Google 主域名与账号体系
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,g.co
+
+# Google API
+DOMAIN-SUFFIX,googleapis.com
+
+# Google 静态资源
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,ggpht.com
+
+# Google 验证码
+DOMAIN-SUFFIX,recaptcha.net
+
+# Gemini API 关键词兜底
 DOMAIN-KEYWORD,generativelanguage
-
 
 # ==========================
 # xAI / Grok
