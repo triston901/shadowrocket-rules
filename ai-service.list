@@ -58,6 +58,13 @@ DOMAIN-SUFFIX,recaptcha.net
 # Gemini API 关键词兜底
 DOMAIN-KEYWORD,generativelanguage
 
+# Google Tracking / Ads （保持 Google 会话出口一致）
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,googleadservices.com
+DOMAIN-SUFFIX,google-analytics.com
+DOMAIN-SUFFIX,googletagmanager.com
+
+
 # ==========================
 # xAI / Grok
 # ==========================
