@@ -6,10 +6,7 @@ DOMAIN-SUFFIX,jd.com
 DOMAIN-SUFFIX,feishucdn.com
 DOMAIN-SUFFIX,feishu.cn
 
-# ==========================
 # ByteDance / Douyin
-# ==========================
-
 DOMAIN-SUFFIX,amemv.com
 DOMAIN-SUFFIX,douyinpic.com
 DOMAIN-SUFFIX,zijieapi.com
