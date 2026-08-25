@@ -5,3 +5,27 @@ DOMAIN-SUFFIX,taobao.com
 DOMAIN-SUFFIX,jd.com
 DOMAIN-SUFFIX,feishucdn.com
 DOMAIN-SUFFIX,feishu.cn
+
+# ==========================
+# ByteDance / Douyin
+# ==========================
+
+DOMAIN-SUFFIX,amemv.com
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN-SUFFIX,zijieapi.com
+DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,qishui.com
+DOMAIN-SUFFIX,ecombdapi.com
+DOMAIN-SUFFIX,bytegecko.com
+DOMAIN-SUFFIX,zjcdn.com
+DOMAIN-SUFFIX,ndcpp.com
+DOMAIN-SUFFIX,baike.com
+
+# 高德
+DOMAIN-SUFFIX,autonavi.com
+
+# 同花顺
+DOMAIN-SUFFIX,iwencai.com
+
+# 中国移动
+DOMAIN-SUFFIX,cmpassport.com
