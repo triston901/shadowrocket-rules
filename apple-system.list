@@ -9,3 +9,15 @@ DOMAIN,gateway.icloud.com.cn
 # Apple 系统连接与设备服务
 DOMAIN-SUFFIX,ess.apple.com
 DOMAIN-SUFFIX,configuration.apple.com
+
+# Apple 中国环境系统服务
+DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,icloud.com.cn
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,aaplimg.com
+DOMAIN-SUFFIX,cdn-apple.com
+DOMAIN-SUFFIX,app-analytics-services.com
+
+# Apple 自有 IP 地址段
+IP-CIDR,17.0.0.0/8,no-resolve
