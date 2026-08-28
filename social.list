@@ -1,12 +1,94 @@
+# social.list
+# 定位：携带登录态的社交与内容平台 -> 美国住宅固定出口
+#
+# 收录标准：端点是否参与账号控制与风控判定（见 D7），而非平台类型。
+# YouTube / Reddit / Medium 属内容社区但带登录态，因此归此文件；
+# 它们的纯 CDN 端点留在 streaming.list。
+
+
+# ==========================
+# X / Twitter
+# ==========================
+
 DOMAIN-SUFFIX,x.com
 DOMAIN-SUFFIX,twitter.com
+DOMAIN-SUFFIX,twimg.com
+DOMAIN-SUFFIX,t.co
+
+
+# ==========================
+# Meta
+# ==========================
 
 DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,fbcdn.net
 DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,cdninstagram.com
+
+
+# ==========================
+# YouTube 主域
+# 必须与 Google 账号同出口，否则同一账号会出现两个来源 IP
+# 视频字节见 streaming.list
+# ==========================
+
+DOMAIN-SUFFIX,youtube.com
+DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,youtube-nocookie.com
+
+
+# ==========================
+# Reddit
+# ==========================
+
+DOMAIN-SUFFIX,reddit.com
+DOMAIN-SUFFIX,redditstatic.com
+DOMAIN-SUFFIX,redditmedia.com
+DOMAIN-SUFFIX,redd.it
+
+
+# ==========================
+# Medium
+# 若你只是匿名阅读、从不登录，可删除本条，由 FINAL 归住宅，行为不变
+# ==========================
+
+DOMAIN-SUFFIX,medium.com
+
+
+# ==========================
+# TikTok 主站与账号端点
+# CDN 与接口域名（tiktokv / tiktokcdn / byteoversea 等）
+# 在 overseas-exception.list 中处理 —— 它们属内容数据面，
+# 收录理由是"纠正 ChinaMax 误判"，不是"属于社交身份"。
+# 不使用 TikTok 可删除本条。
+# ==========================
 
 DOMAIN-SUFFIX,tiktok.com
 
+
+# ==========================
+# LinkedIn
+# ==========================
+
 DOMAIN-SUFFIX,linkedin.com
+DOMAIN-SUFFIX,licdn.com
+
+
+# ==========================
+# Discord
+# ==========================
 
 DOMAIN-SUFFIX,discord.com
+DOMAIN-SUFFIX,discordapp.com
+DOMAIN-SUFFIX,discordapp.net
+DOMAIN-SUFFIX,discord.gg
+
+
+# ==========================
+# Telegram
+# ==========================
+
 DOMAIN-SUFFIX,telegram.org
+DOMAIN-SUFFIX,telegram.me
+DOMAIN-SUFFIX,t.me
+DOMAIN-SUFFIX,telesco.pe
