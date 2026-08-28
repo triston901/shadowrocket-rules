@@ -1,0 +1,70 @@
+# content-delivery.list
+# 原名 streaming.list —— 旧名按品牌诱导收录（"这是不是视频网站"），
+# 是 YouTube 身份分裂事故的成因之一。新名称直接描述收录标准。
+#
+# 定位：内容数据面端点 —— 配置里唯一一条把流量甩离住宅身份的通道
+#
+# 只允许收录：视频分片、音频文件、图片 CDN、安装包、系统更新包、大型静态附件
+# 禁止收录：网站主域、登录域、OAuth、账号 API、支付接口、用户中心、聊天接口
+#
+# 加入前依次自问：
+#   一、这个端点是否参与登录、账号、支付、API 或风控判定？
+#        参与 -> 不要加。删掉即可，FINAL 会自动归到住宅出口
+#   二、它是否属于持续性大流量？
+#        不是 -> 也不要加。无带宽收益，却牺牲身份一致性
+#   两条同时满足，且经实际验证不影响账号，才允许收录
+#
+# 注意：签名 URL 和短期 Token 不等于账号控制面。
+# 视频分片、下载链接常带签名参数，判据看的是"是否参与账号身份判定"，
+# 不是"URL 里有没有 token"。
+#
+# 已移出本文件的域名及去向：
+#   youtube.com / youtu.be        -> social.list（带 Google 登录态）
+#   reddit.com / medium.com       -> social.list（带登录态）
+#   spotify.com                   -> 删除，由 FINAL 归住宅（主域是账号入口）
+#   netflix.com / disneyplus.com  -> 删除，由 FINAL 归住宅（主域是账号入口）
+#   wikipedia.org                 -> 删除，由 FINAL 归住宅（流量小，放这里无收益）
+
+
+# ==========================
+# YouTube 视频字节与缩略图
+# 视频流量几乎全在 googlevideo.com，带宽卸载效果不受主域移出影响
+# ==========================
+
+DOMAIN-SUFFIX,googlevideo.com
+DOMAIN-SUFFIX,ytimg.com
+
+
+# ==========================
+# Netflix 内容分发
+# ==========================
+
+DOMAIN-SUFFIX,nflxvideo.net
+DOMAIN-SUFFIX,nflximg.net
+
+
+# ==========================
+# Spotify 音频分发
+# ==========================
+
+DOMAIN-SUFFIX,scdn.co
+DOMAIN-SUFFIX,spotifycdn.com
+
+
+# ==========================
+# TikTok 视频与内容分发
+# 同时承担两个作用：卸载大流量 + 纠正 ChinaMax 误判
+# （上游 issue #525 确认 ChinaMax 收录了 TikTok 相关域名，
+#   走 DIRECT 会被以中国 IP 为由拒绝服务）
+#
+# 本文件排在 ChinaMax 之前，因此误判不会生效。
+# 待验证：若 TikTok 因 CDN 与接口出口不一致而异常，
+# 将这几条移入 overseas-residential-exception.list。
+# 不使用 TikTok 可整段删除。
+# ==========================
+
+DOMAIN-SUFFIX,tiktokv.com
+DOMAIN-SUFFIX,tiktokcdn.com
+DOMAIN-SUFFIX,tiktokcdn-us.com
+DOMAIN-SUFFIX,byteoversea.com
+DOMAIN-SUFFIX,ibytedtos.com
