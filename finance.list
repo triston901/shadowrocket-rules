@@ -1,14 +1,32 @@
+# finance.list
+# 定位：传统金融与支付 -> 美国住宅固定出口
+#
+# 加密资产已全部移交 crypto.list，避免两个文件重复定义同一域名
+# （原 coinbase.com / kraken.com / binance.com 在两处均存在）
+
+
+# ==========================
+# 支付
+# ==========================
+
 DOMAIN-SUFFIX,paypal.com
+DOMAIN-SUFFIX,paypalobjects.com
 DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,stripecdn.com
+
+
+# ==========================
+# 跨境银行
+# ==========================
 
 DOMAIN-SUFFIX,wise.com
 DOMAIN-SUFFIX,revolut.com
 
-DOMAIN-SUFFIX,coinbase.com
-DOMAIN-SUFFIX,kraken.com
+
+# ==========================
+# 券商与资管
+# ==========================
 
 DOMAIN-SUFFIX,fidelity.com
 DOMAIN-SUFFIX,vanguard.com
 DOMAIN-SUFFIX,schwab.com
-
-DOMAIN-SUFFIX,binance.com
